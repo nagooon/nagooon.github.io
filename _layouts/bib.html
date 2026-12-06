@@ -196,6 +196,9 @@
           {%- if entry.website %}
             <a href="{{ entry.website }}" class="btn btn-sm z-depth-0" role="button">Project Page</a>
           {%- endif %}
+          {%- if entry.dataset %}
+            <a href="{{ entry.dataset }}" class="btn btn-sm z-depth-0" role="button">{% if entry.dataset_name %}{{ entry.dataset_name }}{% else %}Dataset{% endif %}</a>
+          {%- endif %}
           </div>
           {% if site.badges %}
           <div class="badges">
