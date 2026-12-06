@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: M.S. student in Visual Computing Lab at SNU
+subtitle: M.S. in Artificial Intelligence, Seoul National University
 
 profile:
   align: right
@@ -15,10 +15,10 @@ social: true  # includes social icons at the bottom of the page
 education: true
 ---
 
-Hi! I'm Jeonghyeon Na. I am a M.S. student in Visual Computing Lab at SNU, advised by [Prof. Hanbyul Joo](https://jhugestar.github.io/). I received B.S. in Biological Sciences and Computer Science and Engineering in SNU.
+Hi! I'm Jeonghyeon Na. I received my M.S. in Artificial Intelligence from Seoul National University, where I worked in the Visual Computing Lab advised by [Prof. Hanbyul Joo](https://jhugestar.github.io/), and continued there as a researcher until July 2026. Before that, I received B.S. degrees in Biological Sciences and in Computer Science and Engineering from SNU.
 
-My research interests are mainly on multimodal 3D computer vision, and social AI. I like to play around to see how various modes of communications such as voices or texts can help create vision algorithms that's more realistic and acts in a more human-like manner. 
+My research focuses on understanding and generating 3D human motion and human-object interactions, including text-driven interaction generation and egocentric motion capture.
 
-Currently looking for opportunities in job market!
+I am currently on the job market for research scientist and research engineer positions. Feel free to reach out!
 
-Email: prom317@snu.ac.kr
+Email: prom3170@gmail.com
